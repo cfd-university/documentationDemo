@@ -1,0 +1,5 @@
+<map id="linearAlgebraLib::ConjugateGradient" name="linearAlgebraLib::ConjugateGradient">
+<area shape="rect" id="Node000001" title="Implements the Conjugate Gradient method for solving linear systems." alt="" coords="5,96,185,139"/>
+<area shape="rect" id="Node000002" href="$classlinear_algebra_lib_1_1_linear_algebra_solver_base.html" title="A class defining an interface for linear algebra solvers to implement." alt="" coords="17,5,173,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="98,64,98,96,92,96,92,64"/>
+</map>

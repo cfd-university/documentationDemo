@@ -1,0 +1,7 @@
+<map id="linearAlgebraLib::LinearAlgebraSolverBase" name="linearAlgebraLib::LinearAlgebraSolverBase">
+<area shape="rect" id="Node000001" title="A class defining an interface for linear algebra solvers to implement." alt="" coords="100,112,257,155"/>
+<area shape="rect" id="Node000002" href="$classlinear_algebra_lib_1_1_sparse_matrix_c_s_r.html" title="A matrix class with overloaded operators to facilitate arithmetic matrix operations." alt="" coords="5,5,168,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="115,58,139,86,161,110,157,113,136,90,111,61"/>
+<area shape="rect" id="Node000003" href="$classlinear_algebra_lib_1_1_vector.html" title="A vector class with overloaded operators to facilitate arithmetic vector operations." alt="" coords="192,13,352,40"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="265,56,245,90,217,113,214,109,240,86,260,53"/>
+</map>

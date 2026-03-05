@@ -1,0 +1,5 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$classlinear_algebra_lib_1_1_linear_algebra_solver_base.html" title="A class defining an interface for linear algebra solvers to implement." alt="" coords="5,5,162,48"/>
+<area shape="rect" id="Node000001" href="$classlinear_algebra_lib_1_1_conjugate_gradient.html" title="Implements the Conjugate Gradient method for solving linear systems." alt="" coords="210,5,389,48"/>
+<area shape="poly" id="edge1_Node000000_Node000001" title=" " alt="" coords="177,24,209,24,209,29,177,29"/>
+</map>
